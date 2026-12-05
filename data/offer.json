@@ -1,0 +1,57 @@
+{
+ "source": "Broker's offer 5355 (Angebot.pdf), list of units; figures of 2026-12",
+ "units": {
+  "top-01": {
+   "rooms": 1,
+   "price_eur": 197767
+  },
+  "top-02": {
+   "rooms": 2,
+   "price_eur": 246760
+  },
+  "top-03": {
+   "rooms": 2,
+   "price_eur": 305448
+  },
+  "top-04": {
+   "rooms": 2,
+   "price_eur": 329193
+  },
+  "top-05": {
+   "rooms": 2,
+   "price_eur": 322720
+  },
+  "top-06": {
+   "rooms": 2,
+   "price_eur": 370444
+  },
+  "top-07": {
+   "rooms": 2,
+   "price_eur": 314520
+  },
+  "top-08": {
+   "rooms": 2,
+   "price_eur": 348140
+  },
+  "top-09": {
+   "rooms": 2,
+   "price_eur": 288331
+  },
+  "top-11": {
+   "rooms": 2,
+   "price_eur": 383003
+  },
+  "top-13": {
+   "rooms": 2,
+   "price_eur": 365401
+  },
+  "top-17": {
+   "rooms": 4,
+   "price_eur": 718801
+  },
+  "top-19": {
+   "rooms": 3,
+   "price_eur": 606449
+  }
+ }
+}

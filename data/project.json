@@ -1,0 +1,56 @@
+{
+ "id": "floravie",
+ "name": "FLORAVIE",
+ "tagline_de": "Wo Hernals aufblüht.",
+ "address": "Blumengasse 31, 1170 Wien",
+ "locale_default": "de-AT",
+ "locales": [
+  "de-AT",
+  "en"
+ ],
+ "facts_de": [
+  "19 Wohnungen",
+  "Passivhaus-Standard",
+  "Eichenparkett",
+  "Fußbodenheizung",
+  "Kontrollierte Wohnraumlüftung",
+  "Garage mit Autolift (6 Stellplätze)",
+  "Fertigstellung Herbst/Winter 2027"
+ ],
+ "brand": {
+  "wordmark_svg": "brand/floravie-wordmark.svg",
+  "colors": {
+   "ink": "#1B2C48",
+   "ink_soft": "#6F7F9C",
+   "line": "#C9D2DF",
+   "surface": "#FFFFFF",
+   "surface_alt": "#F4F1EA",
+   "green": "#BCCAB6",
+   "available": "#7FA37A",
+   "sold": "#9AA3B2",
+   "highlight": "#E8C468"
+  },
+  "note": "Colours taken from the developer's own floor plans and website. Fonts: choose a refined sans + optional display serif; licence must allow web use."
+ },
+ "contact": {
+  "cta_label_de": "Exposé anfragen",
+  "email": "[KONTAKT_EMAIL]",
+  "phone": "[KONTAKT_TELEFON]",
+  "url": "[KONTAKT_URL]"
+ },
+ "legal": {
+  "imprint_url": "[IMPRESSUM_URL]",
+  "privacy_url": "[DATENSCHUTZ_URL]",
+  "disclaimer_de": "Visualisierungen sind unverbindliche Darstellungen. Änderungen vorbehalten. Flächen laut Verkaufsplänen (Planstand April 2025)."
+ },
+ "status_labels_de": {
+  "available": "Verfügbar",
+  "reserved": "Reserviert",
+  "sold": "Verkauft"
+ },
+ "geo": {
+  "lat": 48.22037,
+  "lon": 16.3353,
+  "true_north_deg_ccw_from_plan_y": 17.0
+ }
+}

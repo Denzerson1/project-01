@@ -1,0 +1,1768 @@
+{
+ "top-01": {
+  "origin": [
+   4.349,
+   -2.916
+  ],
+  "bounds": {
+   "min": [
+    -4.321,
+    -0.2,
+    -2.926
+   ],
+   "max": [
+    5.413,
+    2.6,
+    2.799
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.6,
+    "position": [
+     0.294,
+     0.0,
+     -0.226
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.6,
+    "position": [
+     -3.346,
+     0.0,
+     -1.699
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.6,
+    "position": [
+     3.741,
+     0.0,
+     1.184
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-tile_room3",
+    "height": 2.6,
+    "position": [
+     -2.673,
+     0.0,
+     1.35
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "EG",
+    "z": 0.0,
+    "clear": 2.6
+   }
+  ]
+ },
+ "top-02": {
+  "origin": [
+   3.593,
+   -9.568
+  ],
+  "bounds": {
+   "min": [
+    -3.24,
+    -0.2,
+    -4.398
+   ],
+   "max": [
+    3.147,
+    2.6,
+    4.729
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.6,
+    "position": [
+     -0.026,
+     0.0,
+     -0.17
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.6,
+    "position": [
+     1.674,
+     0.0,
+     -3.223
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-tile_room2",
+    "height": 2.6,
+    "position": [
+     -1.216,
+     0.0,
+     -3.183
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-paving_room3",
+    "height": 2.6,
+    "position": [
+     -0.979,
+     0.0,
+     3.543
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "EG",
+    "z": 0.0,
+    "clear": 2.6
+   }
+  ]
+ },
+ "top-03": {
+  "origin": [
+   8.561,
+   -14.627
+  ],
+  "bounds": {
+   "min": [
+    -7.836,
+    -0.2,
+    -3.107
+   ],
+   "max": [
+    7.344,
+    2.52,
+    2.749
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     -0.319,
+     0.0,
+     -0.298
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     4.799,
+     0.0,
+     -1.957
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-tile_room2",
+    "height": 2.52,
+    "position": [
+     5.584,
+     0.0,
+     0.103
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     2.481,
+     0.0,
+     -1.72
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -4.062,
+     0.0,
+     1.126
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-lawn_room5",
+    "height": 2.52,
+    "position": [
+     -6.354,
+     0.0,
+     1.194
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "EG_Hof",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-04": {
+  "origin": [
+   8.021,
+   -19.494
+  ],
+  "bounds": {
+   "min": [
+    -7.14,
+    -0.2,
+    -2.839
+   ],
+   "max": [
+    7.569,
+    2.52,
+    2.761
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.222,
+     0.0,
+     -0.085
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     5.349,
+     0.0,
+     1.486
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-tile_room2",
+    "height": 2.52,
+    "position": [
+     6.129,
+     0.0,
+     -0.607
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     3.036,
+     0.0,
+     1.193
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -3.52,
+     0.0,
+     1.162
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-lawn_room5",
+    "height": 2.52,
+    "position": [
+     -5.737,
+     0.0,
+     -0.808
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "EG_Hof",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-05": {
+  "origin": [
+   8.048,
+   -24.641
+  ],
+  "bounds": {
+   "min": [
+    -6.926,
+    -0.2,
+    -2.871
+   ],
+   "max": [
+    7.542,
+    2.52,
+    2.854
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.228,
+     0.0,
+     0.012
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     5.296,
+     0.0,
+     -1.703
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-tile_room2",
+    "height": 2.52,
+    "position": [
+     6.102,
+     0.0,
+     1.234
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     3.01,
+     0.0,
+     -1.414
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -3.515,
+     0.0,
+     0.236
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-lawn_room5",
+    "height": 2.52,
+    "position": [
+     -5.617,
+     0.0,
+     -1.216
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "EG_Hof",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-06": {
+  "origin": [
+   3.582,
+   -7.74
+  ],
+  "bounds": {
+   "min": [
+    -3.528,
+    -0.2,
+    -7.825
+   ],
+   "max": [
+    4.473,
+    2.52,
+    7.59
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     -0.78,
+     0.0,
+     1.88
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -1.371,
+     0.0,
+     -5.67
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     1.788,
+     0.0,
+     -0.245
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     -0.142,
+     0.0,
+     -2.532
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-tile_room4",
+    "height": 2.52,
+    "position": [
+     -1.536,
+     0.0,
+     -1.753
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-paving_room5",
+    "height": 2.52,
+    "position": [
+     2.875,
+     0.0,
+     5.541
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-07": {
+  "origin": [
+   8.774,
+   -3.342
+  ],
+  "bounds": {
+   "min": [
+    -4.604,
+    -0.2,
+    -3.427
+   ],
+   "max": [
+    4.541,
+    2.52,
+    3.268
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     1.606,
+     0.0,
+     -0.922
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -2.709,
+     0.0,
+     0.948
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -0.069,
+     0.0,
+     2.003
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-tile_room3",
+    "height": 2.52,
+    "position": [
+     1.892,
+     0.0,
+     1.978
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -2.797,
+     0.0,
+     -2.399
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-08": {
+  "origin": [
+   14.584,
+   -7.797
+  ],
+  "bounds": {
+   "min": [
+    -3.144,
+    -0.2,
+    -7.882
+   ],
+   "max": [
+    2.932,
+    2.52,
+    7.513
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.679,
+     0.0,
+     1.866
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     0.419,
+     0.0,
+     -5.744
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -1.784,
+     0.0,
+     -0.302
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     -0.488,
+     0.0,
+     -2.182
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-tile_room4",
+    "height": 2.52,
+    "position": [
+     1.319,
+     0.0,
+     -2.589
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-paving_room5",
+    "height": 2.52,
+    "position": [
+     -0.591,
+     0.0,
+     5.698
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-09": {
+  "origin": [
+   12.852,
+   -21.011
+  ],
+  "bounds": {
+   "min": [
+    -2.527,
+    -0.2,
+    -6.021
+   ],
+   "max": [
+    2.729,
+    2.35,
+    5.471
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.35,
+    "position": [
+     0.003,
+     0.0,
+     -0.196
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.35,
+    "position": [
+     -1.364,
+     0.0,
+     -4.378
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-tile_room2",
+    "height": 2.35,
+    "position": [
+     0.609,
+     0.0,
+     -4.451
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-paving_room3",
+    "height": 2.35,
+    "position": [
+     0.035,
+     0.0,
+     4.458
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1OG_Hof",
+    "z": 0.0,
+    "clear": 2.35
+   }
+  ]
+ },
+ "top-10": {
+  "origin": [
+   8.144,
+   -20.956
+  ],
+  "bounds": {
+   "min": [
+    -2.729,
+    -0.2,
+    -5.966
+   ],
+   "max": [
+    2.571,
+    2.35,
+    5.516
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.35,
+    "position": [
+     0.013,
+     0.0,
+     -0.141
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.35,
+    "position": [
+     1.381,
+     0.0,
+     -4.614
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-tile_room2",
+    "height": 2.35,
+    "position": [
+     -0.859,
+     0.0,
+     -4.416
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-paving_room3",
+    "height": 2.35,
+    "position": [
+     -0.034,
+     0.0,
+     4.512
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1OG_Hof",
+    "z": 0.0,
+    "clear": 2.35
+   }
+  ]
+ },
+ "top-11": {
+  "origin": [
+   3.428,
+   -7.372
+  ],
+  "bounds": {
+   "min": [
+    -3.374,
+    -0.2,
+    -7.457
+   ],
+   "max": [
+    4.627,
+    2.52,
+    6.445
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     -0.626,
+     0.0,
+     2.248
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -1.217,
+     0.0,
+     -5.302
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     1.942,
+     0.0,
+     0.123
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     0.012,
+     0.0,
+     -2.164
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-tile_room4",
+    "height": 2.52,
+    "position": [
+     -1.382,
+     0.0,
+     -1.385
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-paving_room5",
+    "height": 2.52,
+    "position": [
+     3.526,
+     0.0,
+     5.503
+    ]
+   },
+   {
+    "index": 6,
+    "level": 0,
+    "node": "L0-paving_room6",
+    "height": 2.52,
+    "position": [
+     1.419,
+     0.0,
+     5.549
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "2OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-12": {
+  "origin": [
+   8.82,
+   -3.358
+  ],
+  "bounds": {
+   "min": [
+    -4.65,
+    -0.2,
+    -3.443
+   ],
+   "max": [
+    4.53,
+    2.52,
+    3.252
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.942,
+     0.0,
+     -0.944
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -2.755,
+     0.0,
+     0.932
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -0.117,
+     0.0,
+     1.987
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-tile_room3",
+    "height": 2.52,
+    "position": [
+     2.578,
+     0.0,
+     1.987
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -2.842,
+     0.0,
+     -2.415
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "2OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-13": {
+  "origin": [
+   14.419,
+   -7.476
+  ],
+  "bounds": {
+   "min": [
+    -4.149,
+    -0.2,
+    -7.561
+   ],
+   "max": [
+    3.112,
+    2.52,
+    6.356
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.859,
+     0.0,
+     2.187
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     0.601,
+     0.0,
+     -5.423
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -1.604,
+     0.0,
+     0.019
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     -0.307,
+     0.0,
+     -1.861
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-tile_room4",
+    "height": 2.52,
+    "position": [
+     1.499,
+     0.0,
+     -2.268
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-paving_room5",
+    "height": 2.52,
+    "position": [
+     -3.444,
+     0.0,
+     4.896
+    ]
+   },
+   {
+    "index": 6,
+    "level": 0,
+    "node": "L0-paving_room6",
+    "height": 2.52,
+    "position": [
+     -2.001,
+     0.0,
+     5.832
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "2OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-14": {
+  "origin": [
+   3.554,
+   -7.702
+  ],
+  "bounds": {
+   "min": [
+    -3.501,
+    -0.2,
+    -7.787
+   ],
+   "max": [
+    4.501,
+    2.52,
+    6.801
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     -0.739,
+     0.0,
+     1.931
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -1.343,
+     0.0,
+     -5.632
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     1.816,
+     0.0,
+     -0.207
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     -0.114,
+     0.0,
+     -2.495
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-tile_room4",
+    "height": 2.52,
+    "position": [
+     -1.509,
+     0.0,
+     -1.723
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-paving_room5",
+    "height": 2.52,
+    "position": [
+     1.605,
+     0.0,
+     4.729
+    ]
+   },
+   {
+    "index": 6,
+    "level": 0,
+    "node": "L0-paving_room6",
+    "height": 2.52,
+    "position": [
+     2.35,
+     0.0,
+     5.945
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "3OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-15": {
+  "origin": [
+   8.82,
+   -3.358
+  ],
+  "bounds": {
+   "min": [
+    -4.65,
+    -0.2,
+    -3.443
+   ],
+   "max": [
+    4.53,
+    2.52,
+    3.252
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.942,
+     0.0,
+     -0.944
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -2.755,
+     0.0,
+     0.932
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -0.115,
+     0.0,
+     1.987
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-tile_room3",
+    "height": 2.52,
+    "position": [
+     2.58,
+     0.0,
+     1.987
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -2.842,
+     0.0,
+     -2.415
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "3OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-16": {
+  "origin": [
+   14.32,
+   -7.816
+  ],
+  "bounds": {
+   "min": [
+    -4.04,
+    -0.2,
+    -7.901
+   ],
+   "max": [
+    3.216,
+    2.52,
+    6.693
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     0.963,
+     0.0,
+     1.846
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     0.702,
+     0.0,
+     -5.764
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -1.5,
+     0.0,
+     -0.321
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     -0.204,
+     0.0,
+     -2.201
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-tile_room4",
+    "height": 2.52,
+    "position": [
+     1.602,
+     0.0,
+     -2.609
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-paving_room5",
+    "height": 2.52,
+    "position": [
+     -1.793,
+     0.0,
+     4.58
+    ]
+   },
+   {
+    "index": 6,
+    "level": 0,
+    "node": "L0-paving_room6",
+    "height": 2.52,
+    "position": [
+     -1.898,
+     0.0,
+     5.824
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "3OG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-17": {
+  "origin": [
+   4.793,
+   -7.255
+  ],
+  "bounds": {
+   "min": [
+    -4.715,
+    -0.2,
+    -7.085
+   ],
+   "max": [
+    5.722,
+    5.37,
+    7.747
+   ]
+  },
+  "rooms": [
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     -0.708,
+     0.0,
+     0.368
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-oak_room4",
+    "height": 2.121,
+    "position": [
+     -2.32,
+     0.0,
+     -5.001
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-oak_room5",
+    "height": 2.085,
+    "position": [
+     -1.886,
+     0.0,
+     2.865
+    ]
+   },
+   {
+    "index": 6,
+    "level": 0,
+    "node": "L0-oak_room6",
+    "height": 2.108,
+    "position": [
+     0.924,
+     0.0,
+     2.843
+    ]
+   },
+   {
+    "index": 7,
+    "level": 0,
+    "node": "L0-tile_room7",
+    "height": 2.52,
+    "position": [
+     -2.985,
+     0.0,
+     -2.333
+    ]
+   },
+   {
+    "index": 8,
+    "level": 0,
+    "node": "L0-tile_room8",
+    "height": 2.52,
+    "position": [
+     -2.613,
+     0.0,
+     -0.49
+    ]
+   },
+   {
+    "index": 9,
+    "level": 0,
+    "node": "L0-paving_room9",
+    "height": 2.52,
+    "position": [
+     1.775,
+     0.0,
+     6.274
+    ]
+   },
+   {
+    "index": 0,
+    "level": 1,
+    "node": "L1-oak_room0",
+    "height": 2.52,
+    "position": [
+     -1.595,
+     2.85,
+     -1.766
+    ]
+   },
+   {
+    "index": 1,
+    "level": 1,
+    "node": "L1-oak_room1",
+    "height": 1.815,
+    "position": [
+     4.207,
+     2.85,
+     -2.715
+    ]
+   },
+   {
+    "index": 2,
+    "level": 1,
+    "node": "L1-paving_room2",
+    "height": 2.52,
+    "position": [
+     1.803,
+     2.85,
+     1.47
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1DG",
+    "z": 0.0,
+    "clear": 2.52
+   },
+   {
+    "name": "2DG",
+    "z": 2.8499999999999996,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-18": {
+  "origin": [
+   8.802,
+   -3.477
+  ],
+  "bounds": {
+   "min": [
+    -4.632,
+    -0.2,
+    -3.337
+   ],
+   "max": [
+    4.513,
+    2.52,
+    3.148
+   ]
+  },
+  "rooms": [
+   {
+    "index": 0,
+    "level": 0,
+    "node": "L0-oak_room0",
+    "height": 2.52,
+    "position": [
+     2.506,
+     0.0,
+     -0.822
+    ]
+   },
+   {
+    "index": 1,
+    "level": 0,
+    "node": "L0-oak_room1",
+    "height": 2.52,
+    "position": [
+     -2.737,
+     0.0,
+     0.54
+    ]
+   },
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     0.174,
+     0.0,
+     2.094
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-tile_room3",
+    "height": 2.52,
+    "position": [
+     2.598,
+     0.0,
+     1.883
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-paving_room4",
+    "height": 2.52,
+    "position": [
+     -2.138,
+     0.0,
+     -2.419
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1DG",
+    "z": 0.0,
+    "clear": 2.52
+   }
+  ]
+ },
+ "top-19": {
+  "origin": [
+   13.761,
+   -7.636
+  ],
+  "bounds": {
+   "min": [
+    -3.801,
+    -0.2,
+    -7.466
+   ],
+   "max": [
+    3.77,
+    5.37,
+    6.869
+   ]
+  },
+  "rooms": [
+   {
+    "index": 2,
+    "level": 0,
+    "node": "L0-oak_room2",
+    "height": 2.52,
+    "position": [
+     -0.281,
+     0.0,
+     -0.019
+    ]
+   },
+   {
+    "index": 3,
+    "level": 0,
+    "node": "L0-oak_room3",
+    "height": 2.52,
+    "position": [
+     1.002,
+     0.0,
+     -5.315
+    ]
+   },
+   {
+    "index": 4,
+    "level": 0,
+    "node": "L0-oak_room4",
+    "height": 2.52,
+    "position": [
+     1.439,
+     0.0,
+     2.494
+    ]
+   },
+   {
+    "index": 5,
+    "level": 0,
+    "node": "L0-oak_room5",
+    "height": 2.52,
+    "position": [
+     -1.291,
+     0.0,
+     2.462
+    ]
+   },
+   {
+    "index": 6,
+    "level": 0,
+    "node": "L0-tile_room6",
+    "height": 2.52,
+    "position": [
+     1.967,
+     0.0,
+     -2.671
+    ]
+   },
+   {
+    "index": 7,
+    "level": 0,
+    "node": "L0-tile_room7",
+    "height": 2.52,
+    "position": [
+     1.604,
+     0.0,
+     -0.871
+    ]
+   },
+   {
+    "index": 8,
+    "level": 0,
+    "node": "L0-paving_room8",
+    "height": 2.52,
+    "position": [
+     -1.335,
+     0.0,
+     5.612
+    ]
+   },
+   {
+    "index": 0,
+    "level": 1,
+    "node": "L1-oak_room0",
+    "height": 2.52,
+    "position": [
+     1.099,
+     2.85,
+     -1.764
+    ]
+   },
+   {
+    "index": 1,
+    "level": 1,
+    "node": "L1-paving_room1",
+    "height": 2.52,
+    "position": [
+     -2.296,
+     2.85,
+     1.241
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "name": "1DG",
+    "z": 0.0,
+    "clear": 2.52
+   },
+   {
+    "name": "2DG",
+    "z": 2.8499999999999996,
+    "clear": 2.52
+   }
+  ]
+ }
+}

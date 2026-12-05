@@ -1,0 +1,1415 @@
+{
+ "generated": "2026-12-05",
+ "source": "Company sales plans (Verkaufspläne, April 2025) for all areas and rooms; status as of December 2026",
+ "units": [
+  {
+   "id": "top-01",
+   "label": "Top 01",
+   "level": "EG",
+   "level_label_de": "Erdgeschoß",
+   "levels": [
+    "EG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 1,
+   "living_area_m2": 31.06,
+   "outdoor": [],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-01.png",
+   "glb": "models/top-01.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "EG",
+     "finish": "Parkett",
+     "area_m2": 19.71,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "EG",
+     "finish": "Parkett",
+     "area_m2": 2.32,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "EG",
+     "finish": "Parkett",
+     "area_m2": 3.94,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "EG",
+     "finish": "Fliesen",
+     "area_m2": 5.09,
+     "zone": "indoor"
+    }
+   ],
+   "note": "Street front",
+   "views": []
+  },
+  {
+   "id": "top-02",
+   "label": "Top 02",
+   "level": "EG",
+   "level_label_de": "Erdgeschoß",
+   "levels": [
+    "EG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 1,
+   "living_area_m2": 31.59,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 9.02
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-02.png",
+   "glb": "models/top-02.glb",
+   "room_list": [
+    {
+     "name": "Zimmer",
+     "level": "EG",
+     "finish": "Parkett",
+     "area_m2": 22.97,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "EG",
+     "finish": "Parkett",
+     "area_m2": 3.77,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "EG",
+     "finish": "Fliesen",
+     "area_m2": 4.85,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "EG",
+     "finish": "Betonplatten",
+     "area_m2": 9.02,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-03",
+   "label": "Top 03",
+   "level": "EG_Hof",
+   "level_label_de": "Erdgeschoß (Hoftrakt)",
+   "levels": [
+    "EG_Hof"
+   ],
+   "block": "Hoftrakt",
+   "type": "Appartement",
+   "rooms": 1,
+   "living_area_m2": 42.15,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 5.59
+    },
+    {
+     "type": "garden",
+     "label_de": "Garten",
+     "area_m2": 8.68
+    },
+    {
+     "type": "green",
+     "label_de": "Grünfläche",
+     "area_m2": 1.64
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-03.png",
+   "glb": "models/top-03.glb",
+   "room_list": [
+    {
+     "name": "Zimmer",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 29.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 5.48,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "EG_Hof",
+     "finish": "Fliesen",
+     "area_m2": 5.42,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 1.65,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "EG_Hof",
+     "finish": "Betonplatten",
+     "area_m2": 5.59,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Garten",
+     "level": "EG_Hof",
+     "finish": "Rasen",
+     "area_m2": 8.68,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Gruenflaeche",
+     "level": "EG_Hof",
+     "finish": "Rasen",
+     "area_m2": 1.64,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-04",
+   "label": "Top 04",
+   "level": "EG_Hof",
+   "level_label_de": "Erdgeschoß (Hoftrakt)",
+   "levels": [
+    "EG_Hof"
+   ],
+   "block": "Hoftrakt",
+   "type": "Appartement",
+   "rooms": 1,
+   "living_area_m2": 42.51,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 8.82
+    },
+    {
+     "type": "garden",
+     "label_de": "Garten",
+     "area_m2": 12.78
+    },
+    {
+     "type": "green",
+     "label_de": "Grünfläche",
+     "area_m2": 2.3
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-04.png",
+   "glb": "models/top-04.glb",
+   "room_list": [
+    {
+     "name": "Zimmer",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 29.84,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 5.69,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "EG_Hof",
+     "finish": "Fliesen",
+     "area_m2": 5.31,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 1.67,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "EG_Hof",
+     "finish": "Betonplatten",
+     "area_m2": 8.82,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Garten",
+     "level": "EG_Hof",
+     "finish": "Rasen",
+     "area_m2": 12.78,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Gruenflaeche",
+     "level": "EG_Hof",
+     "finish": "Rasen",
+     "area_m2": 2.3,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-05",
+   "label": "Top 05",
+   "level": "EG_Hof",
+   "level_label_de": "Erdgeschoß (Hoftrakt)",
+   "levels": [
+    "EG_Hof"
+   ],
+   "block": "Hoftrakt",
+   "type": "Appartement",
+   "rooms": 1,
+   "living_area_m2": 43.01,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 8.4
+    },
+    {
+     "type": "garden",
+     "label_de": "Garten",
+     "area_m2": 11.63
+    },
+    {
+     "type": "green",
+     "label_de": "Grünfläche",
+     "area_m2": 8.08
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-05.png",
+   "glb": "models/top-05.glb",
+   "room_list": [
+    {
+     "name": "Zimmer",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 30.26,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 5.69,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "EG_Hof",
+     "finish": "Fliesen",
+     "area_m2": 5.39,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "EG_Hof",
+     "finish": "Parkett",
+     "area_m2": 1.67,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "EG_Hof",
+     "finish": "Betonplatten",
+     "area_m2": 8.4,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Garten",
+     "level": "EG_Hof",
+     "finish": "Rasen",
+     "area_m2": 11.63,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Gruenflaeche",
+     "level": "EG_Hof",
+     "finish": "Rasen",
+     "area_m2": 8.08,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-06",
+   "label": "Top 06",
+   "level": "1OG",
+   "level_label_de": "1. Stock",
+   "levels": [
+    "1OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 47.37,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 10.06
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-06.png",
+   "glb": "models/top-06.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 23.08,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 11.67,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 3.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "1OG",
+     "finish": "Fliesen",
+     "area_m2": 4.56,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "1OG",
+     "finish": "Betonplatten",
+     "area_m2": 10.06,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "Plus gravel-bed paving 12.87 m2 next to terrace",
+   "views": []
+  },
+  {
+   "id": "top-07",
+   "label": "Top 07",
+   "level": "1OG",
+   "level_label_de": "1. Stock",
+   "levels": [
+    "1OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 41.37,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 4.33
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-07.png",
+   "glb": "models/top-07.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 20.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 12.28,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 3.49,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "1OG",
+     "finish": "Fliesen",
+     "area_m2": 5.23,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "1OG",
+     "finish": "Betonplatten",
+     "area_m2": 4.33,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-08",
+   "label": "Top 08",
+   "level": "1OG",
+   "level_label_de": "1. Stock",
+   "levels": [
+    "1OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 44.89,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 8.71
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-08.png",
+   "glb": "models/top-08.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 21.76,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 10.61,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 3.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "1OG",
+     "finish": "Parkett",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "1OG",
+     "finish": "Fliesen",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "1OG",
+     "finish": "Betonplatten",
+     "area_m2": 8.71,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-09",
+   "label": "Top 09",
+   "level": "1OG_Hof",
+   "level_label_de": "1. Stock (Hoftrakt)",
+   "levels": [
+    "1OG_Hof"
+   ],
+   "block": "Hoftrakt",
+   "type": "Appartement",
+   "rooms": 1,
+   "living_area_m2": 35.64,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 9.54
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-09.png",
+   "glb": "models/top-09.glb",
+   "room_list": [
+    {
+     "name": "Zimmer",
+     "level": "1OG_Hof",
+     "finish": "Parkett",
+     "area_m2": 27.45,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1OG_Hof",
+     "finish": "Parkett",
+     "area_m2": 3.52,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "1OG_Hof",
+     "finish": "Fliesen",
+     "area_m2": 4.69,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "1OG_Hof",
+     "finish": "Betonplatten",
+     "area_m2": 9.54,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "Layout variant 1",
+   "views": []
+  },
+  {
+   "id": "top-10",
+   "label": "Top 10",
+   "level": "1OG_Hof",
+   "level_label_de": "1. Stock (Hoftrakt)",
+   "levels": [
+    "1OG_Hof"
+   ],
+   "block": "Hoftrakt",
+   "type": "Appartement",
+   "rooms": 1,
+   "living_area_m2": 36.0,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 9.54
+    }
+   ],
+   "status": "sold",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-10.png",
+   "glb": "models/top-10.glb",
+   "room_list": [
+    {
+     "name": "Zimmer",
+     "level": "1OG_Hof",
+     "finish": "Parkett",
+     "area_m2": 27.52,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1OG_Hof",
+     "finish": "Parkett",
+     "area_m2": 3.31,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "1OG_Hof",
+     "finish": "Fliesen",
+     "area_m2": 5.17,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "1OG_Hof",
+     "finish": "Betonplatten",
+     "area_m2": 9.54,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "Layout variant 1",
+   "views": []
+  },
+  {
+   "id": "top-11",
+   "label": "Top 11",
+   "level": "2OG",
+   "level_label_de": "2. Stock",
+   "levels": [
+    "2OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 47.37,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 3.05
+    },
+    {
+     "type": "balcony",
+     "label_de": "Balkon",
+     "area_m2": 4.04
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-11.png",
+   "glb": "models/top-11.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 23.08,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 11.67,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 3.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "2OG",
+     "finish": "Fliesen",
+     "area_m2": 4.56,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "2OG",
+     "finish": "Betonplatten",
+     "area_m2": 3.05,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Balkon",
+     "level": "2OG",
+     "finish": "Betonplatten",
+     "area_m2": 4.04,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-12",
+   "label": "Top 12",
+   "level": "2OG",
+   "level_label_de": "2. Stock",
+   "levels": [
+    "2OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 41.51,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 4.33
+    }
+   ],
+   "status": "sold",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-12.png",
+   "glb": "models/top-12.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 20.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 12.28,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 3.49,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "2OG",
+     "finish": "Fliesen",
+     "area_m2": 5.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "2OG",
+     "finish": "Betonplatten",
+     "area_m2": 4.33,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-13",
+   "label": "Top 13",
+   "level": "2OG",
+   "level_label_de": "2. Stock",
+   "levels": [
+    "2OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 44.96,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 3.06
+    },
+    {
+     "type": "balcony",
+     "label_de": "Balkon",
+     "area_m2": 4.02
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-13.png",
+   "glb": "models/top-13.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 21.76,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 10.61,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 3.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "2OG",
+     "finish": "Parkett",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "2OG",
+     "finish": "Fliesen",
+     "area_m2": 4.53,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "2OG",
+     "finish": "Betonplatten",
+     "area_m2": 3.06,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Balkon",
+     "level": "2OG",
+     "finish": "Betonplatten",
+     "area_m2": 4.02,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-14",
+   "label": "Top 14",
+   "level": "3OG",
+   "level_label_de": "3. Stock",
+   "levels": [
+    "3OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 47.37,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 3.05
+    },
+    {
+     "type": "balcony",
+     "label_de": "Balkon",
+     "area_m2": 6.84
+    }
+   ],
+   "status": "sold",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-14.png",
+   "glb": "models/top-14.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 23.08,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 11.67,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 3.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "3OG",
+     "finish": "Fliesen",
+     "area_m2": 4.56,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "3OG",
+     "finish": "Betonplatten",
+     "area_m2": 3.05,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Balkon",
+     "level": "3OG",
+     "finish": "Betonplatten",
+     "area_m2": 6.84,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-15",
+   "label": "Top 15",
+   "level": "3OG",
+   "level_label_de": "3. Stock",
+   "levels": [
+    "3OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 41.51,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 4.33
+    }
+   ],
+   "status": "sold",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-15.png",
+   "glb": "models/top-15.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 20.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 12.28,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 3.49,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "3OG",
+     "finish": "Fliesen",
+     "area_m2": 5.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "3OG",
+     "finish": "Betonplatten",
+     "area_m2": 4.33,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-16",
+   "label": "Top 16",
+   "level": "3OG",
+   "level_label_de": "3. Stock",
+   "levels": [
+    "3OG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 44.89,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 3.05
+    },
+    {
+     "type": "balcony",
+     "label_de": "Balkon",
+     "area_m2": 6.84
+    }
+   ],
+   "status": "sold",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-16.png",
+   "glb": "models/top-16.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 21.76,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 10.61,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 3.6,
+     "zone": "indoor"
+    },
+    {
+     "name": "SR Schrankraum",
+     "level": "3OG",
+     "finish": "Parkett",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "3OG",
+     "finish": "Fliesen",
+     "area_m2": 4.46,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "3OG",
+     "finish": "Betonplatten",
+     "area_m2": 3.05,
+     "zone": "outdoor"
+    },
+    {
+     "name": "Balkon",
+     "level": "3OG",
+     "finish": "Betonplatten",
+     "area_m2": 6.84,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-17",
+   "label": "Top 17",
+   "level": "1DG",
+   "level_label_de": "Dachgeschoß",
+   "levels": [
+    "1DG",
+    "2DG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Maisonette",
+   "rooms": 4,
+   "living_area_m2": 89.56,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 16.46
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-17.png",
+   "glb": "models/top-17.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "2DG",
+     "finish": "Parkett",
+     "area_m2": 35.67,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "2DG",
+     "finish": "Parkett",
+     "area_m2": 10.39,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "2DG",
+     "finish": "Betonplatten",
+     "area_m2": 6.21,
+     "zone": "outdoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 10.11,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 12.07,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 10.74,
+     "zone": "indoor"
+    },
+    {
+     "name": "Garderobe",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 3.79,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad",
+     "level": "1DG",
+     "finish": "Fliesen",
+     "area_m2": 4.99,
+     "zone": "indoor"
+    },
+    {
+     "name": "WC",
+     "level": "1DG",
+     "finish": "Fliesen",
+     "area_m2": 1.8,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "1DG",
+     "finish": "Betonplatten",
+     "area_m2": 10.25,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "1DG + 2DG; terraces 10.25 (1DG) + 6.21 (2DG); internal stair 15 steps 19/24",
+   "views": []
+  },
+  {
+   "id": "top-18",
+   "label": "Top 18",
+   "level": "1DG",
+   "level_label_de": "Dachgeschoß",
+   "levels": [
+    "1DG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Wohnung",
+   "rooms": 2,
+   "living_area_m2": 41.45,
+   "outdoor": [
+    {
+     "type": "loggia",
+     "label_de": "Loggia",
+     "area_m2": 3.98
+    }
+   ],
+   "status": "sold",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-18.png",
+   "glb": "models/top-18.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 20.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 12.76,
+     "zone": "indoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 2.95,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad/WC",
+     "level": "1DG",
+     "finish": "Fliesen",
+     "area_m2": 5.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Loggia",
+     "level": "1DG",
+     "finish": "Betonplatten",
+     "area_m2": 3.98,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "",
+   "views": []
+  },
+  {
+   "id": "top-19",
+   "label": "Top 19",
+   "level": "1DG",
+   "level_label_de": "Dachgeschoß",
+   "levels": [
+    "1DG",
+    "2DG"
+   ],
+   "block": "Vorderhaus",
+   "type": "Maisonette",
+   "rooms": 3,
+   "living_area_m2": 73.82,
+   "outdoor": [
+    {
+     "type": "terrace",
+     "label_de": "Terrasse",
+     "area_m2": 17.37
+    }
+   ],
+   "status": "available",
+   "price_eur": null,
+   "price_visible": false,
+   "floorplan": "floorplans/top-19.png",
+   "glb": "models/top-19.glb",
+   "room_list": [
+    {
+     "name": "Wohnkueche",
+     "level": "2DG",
+     "finish": "Parkett",
+     "area_m2": 32.57,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "2DG",
+     "finish": "Betonplatten",
+     "area_m2": 7.12,
+     "zone": "outdoor"
+    },
+    {
+     "name": "VR Vorraum",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 9.34,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 11.17,
+     "zone": "indoor"
+    },
+    {
+     "name": "Zimmer",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 10.37,
+     "zone": "indoor"
+    },
+    {
+     "name": "Garderobe",
+     "level": "1DG",
+     "finish": "Parkett",
+     "area_m2": 3.79,
+     "zone": "indoor"
+    },
+    {
+     "name": "Bad",
+     "level": "1DG",
+     "finish": "Fliesen",
+     "area_m2": 4.78,
+     "zone": "indoor"
+    },
+    {
+     "name": "WC",
+     "level": "1DG",
+     "finish": "Fliesen",
+     "area_m2": 1.8,
+     "zone": "indoor"
+    },
+    {
+     "name": "Terrasse",
+     "level": "1DG",
+     "finish": "Betonplatten",
+     "area_m2": 10.25,
+     "zone": "outdoor"
+    }
+   ],
+   "note": "1DG + 2DG; terraces 10.25 (1DG) + 7.12 (2DG); internal stair 15 steps 19/24",
+   "views": []
+  }
+ ]
+}
