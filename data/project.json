@@ -15,7 +15,7 @@
   "Fußbodenheizung",
   "Kontrollierte Wohnraumlüftung",
   "Garage mit Autolift (6 Stellplätze)",
-  "Fertigstellung Herbst/Winter 2027"
+  "Beziehbar ab Frühsommer 2027 laut Angebot"
  ],
  "brand": {
   "wordmark_svg": "brand/floravie-wordmark.svg",
@@ -34,9 +34,10 @@
  },
  "contact": {
   "cta_label_de": "Exposé anfragen",
-  "email": "[KONTAKT_EMAIL]",
-  "phone": "[KONTAKT_TELEFON]",
-  "url": "[KONTAKT_URL]"
+  "name": "Sophia Ehinger",
+  "email": "ehinger@lifestyle-properties.at",
+  "phone": "+43 681 81396551",
+  "url": ""
  },
  "legal": {
   "imprint_url": "[IMPRESSUM_URL]",

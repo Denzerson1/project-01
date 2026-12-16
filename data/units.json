@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05",
- "source": "Company sales plans (Verkaufspläne, April 2025) for all areas and rooms; status as of December 2026",
+ "source": "5355 Verkaufspläne, April 2025 (areas and layouts). 5355-Kauf-1170-Angebot.pdf, p. 4 (available apartments, prices and room counts).",
  "units": [
   {
    "id": "top-01",
@@ -63,7 +63,7 @@
    ],
    "block": "Vorderhaus",
    "type": "Wohnung",
-   "rooms": 1,
+   "rooms": 2,
    "living_area_m2": 31.59,
    "outdoor": [
     {
@@ -120,7 +120,7 @@
    ],
    "block": "Hoftrakt",
    "type": "Appartement",
-   "rooms": 1,
+   "rooms": 2,
    "living_area_m2": 42.15,
    "outdoor": [
     {
@@ -208,7 +208,7 @@
    ],
    "block": "Hoftrakt",
    "type": "Appartement",
-   "rooms": 1,
+   "rooms": 2,
    "living_area_m2": 42.51,
    "outdoor": [
     {
@@ -296,7 +296,7 @@
    ],
    "block": "Hoftrakt",
    "type": "Appartement",
-   "rooms": 1,
+   "rooms": 2,
    "living_area_m2": 43.01,
    "outdoor": [
     {
@@ -590,7 +590,7 @@
    ],
    "block": "Hoftrakt",
    "type": "Appartement",
-   "rooms": 1,
+   "rooms": 2,
    "living_area_m2": 35.64,
    "outdoor": [
     {
@@ -1268,8 +1268,8 @@
    "living_area_m2": 41.45,
    "outdoor": [
     {
-     "type": "loggia",
-     "label_de": "Loggia",
+     "type": "terrace",
+     "label_de": "Terrasse",
      "area_m2": 3.98
     }
    ],
@@ -1308,7 +1308,7 @@
      "zone": "indoor"
     },
     {
-     "name": "Loggia",
+     "name": "Terrasse",
      "level": "1DG",
      "finish": "Betonplatten",
      "area_m2": 3.98,
